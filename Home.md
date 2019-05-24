@@ -32,3 +32,21 @@ Welcome to the Car-Rental-CMS-in-Java wiki!
 
 
 ![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Car%20Profile%20in%20a%20new%20window.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Customer%20Profile%20in%20a%20new%20Window.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Staff%20Profile%20in%20a%20new%20Window.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Car%20and%20Customer%20profile%20open.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Rented%20out%20Vehicle.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Selecting%20profile%20image.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Image%20upload%20in%20progress.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Successful%20image%20upload%20to%20DropBox.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Image%20uploading%20failure.png)
+
+![](https://github.com/antoniosTriant/Car-Rental-CMS-in-Java/blob/master/documentation/images/Image%20in%20dropbox.png)
